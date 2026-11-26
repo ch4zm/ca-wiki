@@ -1,8 +1,8 @@
 ---
 title: Overview
 tags: [overview, synthesis]
-sources: [eppstein-2010-growth-and-decay-in-life-like-ca, eppstein-gliders-in-life-like-cellular-automata, eppstein-2002-searching-for-spaceships, bays-1987-candidates-for-the-game-of-life-in-three-dimensions, bays-1994-cellular-automata-in-the-triangular-tessellation, bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations, lifewiki-brians-brain, lifewiki-star-trek, lifewiki-wireworld, lifewiki-seeds, lifewiki-rulestring, lifewiki-life-like-cellular-automaton, lifewiki-von-neumann-neighbourhood, lifewiki-hexagonal-neighbourhood, lifewiki-larger-than-life, lifewiki-higher-range-outer-totalistic-rule, lifewiki-higher-range-isotropic-non-totalistic-rule, lifewiki-ruleloader, lifewiki-unit-cell, lifewiki-apgsearch, lifewiki-catagolue, cgol-ch7-stable-circuitry, cgol-ch8-guns-and-glider-streams, cgol-ch9-universal-computation, cgol-ch10-self-supporting-spaceships, cgol-ch11-universal-construction, lifewiki-generations, lifewiki-star-wars, lifewiki-list-of-generations-rules, golly-help-generations, cgol-ch12-0e0p-metacell, cgol-ch6-periodic-circuitry, cgol-ch5-glider-synthesis, cgol-ch4-spaceships-and-moving-objects, cgol-ch3-oscillators, cgol-ch2-still-lifes, conways-game-of-life-mathematics-and-construction, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, theory-of-self-reproducing-automata, tsra-editors-introduction, tsra-lecture-2, tsra-lecture-3, tsra-lecture-4, tsra-lecture-5, tsra-part2-ch1, tsra-part2-ch2, tsra-part2-ch3, tsra-part2-ch4, tsra-part2-ch5, endomorphisms-and-automorphisms-of-the-shift-dynamical-system, machine-models-of-self-reproduction, converse-of-moores-garden-of-eden-theorem, statistical-mechanics-of-cellular-automata, planetmath-garden-of-eden-theorem, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, automata-universality-computation, aucm-ch12-linear-cellular-automata-and-decidability]
-updated: 2026-09-25
+sources: [eppstein-2010-growth-and-decay-in-life-like-ca, eppstein-gliders-in-life-like-cellular-automata, eppstein-2002-searching-for-spaceships, bays-1987-candidates-for-the-game-of-life-in-three-dimensions, bays-1994-cellular-automata-in-the-triangular-tessellation, bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations, raw/lifewiki-brians-brain.md, raw/lifewiki-star-trek.md, raw/lifewiki-wireworld.md, raw/lifewiki-seeds.md, raw/lifewiki-rulestring.md, raw/lifewiki-life-like-cellular-automaton.md, raw/lifewiki-von-neumann-neighbourhood.md, raw/lifewiki-hexagonal-neighbourhood.md, raw/lifewiki-larger-than-life.md, raw/lifewiki-higher-range-outer-totalistic-rule.md, raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md, raw/lifewiki-ruleloader.md, raw/lifewiki-unit-cell.md, raw/lifewiki-apgsearch.md, raw/lifewiki-catagolue.md, cgol-ch7-stable-circuitry, cgol-ch8-guns-and-glider-streams, cgol-ch9-universal-computation, cgol-ch10-self-supporting-spaceships, cgol-ch11-universal-construction, raw/lifewiki-generations.md, raw/lifewiki-star-wars.md, raw/lifewiki-list-of-generations-rules.md, golly-help-generations, cgol-ch12-0e0p-metacell, cgol-ch6-periodic-circuitry, cgol-ch5-glider-synthesis, cgol-ch4-spaceships-and-moving-objects, cgol-ch3-oscillators, cgol-ch2-still-lifes, conways-game-of-life-mathematics-and-construction, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, theory-of-self-reproducing-automata, tsra-editors-introduction, tsra-lecture-2, tsra-lecture-3, tsra-lecture-4, tsra-lecture-5, tsra-part2-ch1, tsra-part2-ch2, tsra-part2-ch3, tsra-part2-ch4, tsra-part2-ch5, endomorphisms-and-automorphisms-of-the-shift-dynamical-system, machine-models-of-self-reproduction, converse-of-moores-garden-of-eden-theorem, statistical-mechanics-of-cellular-automata, planetmath-garden-of-eden-theorem, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, automata-universality-computation, aucm-ch12-linear-cellular-automata-and-decidability, gravner-griffeath-1998-cellular-automaton-growth-on-z2]
+updated: 2026-11-26
 ---
 
 # Cellular Automata — Overview
@@ -61,6 +61,11 @@ Spaceships in any of these rules are found by [[row-by-row-search](pages/row-by-
 path search through a de Bruijn-style graph. Other grids ask the same question, what counts as a Game of Life, with their own answers
 ([[gl-rule](pages/gl-rule.md)]): the [[triangular-neighbourhood](pages/triangular-neighbourhood.md)] has many qualifying rules, and
 [[three-dimensional-life](pages/three-dimensional-life.md)] has rules with their own gliders.
+
+**Growth and shape.** For [[threshold-growth](pages/threshold-growth.md)], where an empty cell joins once θ
+neighbors are occupied, the theory is complete: a rule fills the plane when θ is below about half the neighborhood, and a
+growing blob's shape is a polygon fixed by how fast its flat edges advance. Rules without that monotonicity, such as
+[[life-without-death](pages/life-without-death.md)] and [[diamoeba](pages/diamoeba.md)], escape the theory, and Life itself sits close to critical.
 
 **Foundations.** Two logical ingredients underlie everything: networks of idealized
 threshold elements ([[mcculloch-pitts-neuron](pages/mcculloch-pitts-neuron.md)]) and Turing's
@@ -341,3 +346,6 @@ language recognizers
 - [[first-order-theory-of-cellular-automata](pages/first-order-theory-of-cellular-automata.md)]
 - [[de-bruijn-graph](pages/de-bruijn-graph.md)]
 - [[reachability-in-cellular-automata](pages/reachability-in-cellular-automata.md)]
+- [[threshold-growth](pages/threshold-growth.md)]
+- [[life-without-death](pages/life-without-death.md)]
+- [[diamoeba](pages/diamoeba.md)]
