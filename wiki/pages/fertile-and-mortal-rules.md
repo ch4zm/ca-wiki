@@ -5,7 +5,7 @@ summary: Eppstein's two yes/no tests for a Life-like rule - fertile if some fini
 tags: [concept, classification, fertile, mortal, rule-space, life-like, growth, decay]
 sources: [eppstein-2010-growth-and-decay-in-life-like-ca, eppstein-gliders-in-life-like-cellular-automata]
 created: 2026-09-25
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Fertile and mortal rules
@@ -36,7 +36,7 @@ dies ([[game-of-life](pages/game-of-life.md)]), whose proof uses patterns that f
 - In **B3**, spaceship searches show 10,736 of the 16,384 rules fertile. A diamond-shaped
   bounding argument proves 64 infertile (B3 rules with none of B1245 and none of
   S012345). That leaves 5,584 open, so 96% of all 131,072 rules without B0 are settled. Fertility without
-  spaceships also occurs, as in the ladders of Life without Death.
+  spaceships also occurs, as in the ladders of [[life-without-death](pages/life-without-death.md)].
 
 **Deciding mortality.** Dean Hickerson's duality makes mortality a still-life question: a
 pattern fades in a rule exactly when it is a still life of the rule with the same births
@@ -56,7 +56,7 @@ diamond can never shrink, and then no spaceship can exist.[^6]
 
 | | Mortal | Immortal |
 |---|---|---|
-| **Fertile** | where engineered complexity lives: Life, HighLife, B36/S245, Morley, B37/S23, Day & Night, Diamoeba, B35/S236, many B2 rules | B1 rules; the Fredkin parity rule B1357/S1357, all replicators; Life without Death with its ladders |
+| **Fertile** | where engineered complexity lives: Life, HighLife, B36/S245, Morley, B37/S23, Day & Night, [[diamoeba](pages/diamoeba.md)], B35/S236, many B2 rules | B1 rules; the Fredkin parity rule B1357/S1357, all replicators; [[life-without-death](pages/life-without-death.md)] with its ladders |
 | **Infertile** | Anneal (B4678/S35678), which coarsens into live and dead blobs | B4/S01234, which freezes into striped regions |
 
 The hypothesis is that the fertile-and-mortal region holds the rules most likely to carry

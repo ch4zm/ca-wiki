@@ -5,7 +5,7 @@ summary: Eppstein's chapter replacing Wolfram's random-start classes with two ye
 tags: [source, paper, eppstein, classification, fertile, mortal, life-like, rule-space, wolfram-classes, replicators]
 sources: [eppstein-2010-growth-and-decay-in-life-like-ca]
 created: 2026-09-25
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Eppstein (2010), Growth and Decay in Life-Like Cellular Automata
@@ -33,11 +33,11 @@ rule ([[fertile-and-mortal-rules](pages/fertile-and-mortal-rules.md)]).[^2]
 The hypothesis is that fertile-and-mortal rules are where complex engineered patterns
 live. A tour of rules backs it: HighLife's replicator-built oscillators, guns and rakes,
 B36/S245's shuttle replicator and slow spaceships, Morley's puffers and breeders, B37/S23's
-puddlejumper, Day & Night's gun-antigun boundaries, Diamoeba's spacefiller, B35/S236's
+puddlejumper, Day & Night's gun-antigun boundaries, [[diamoeba](pages/diamoeba.md)]'s spacefiller, B35/S236's
 quadratic growth, and B2 rules with photons and a photon-replicator random walk. These
 rules span Wolfram classes II, III and IV, so the Wolfram class does not predict where the
 engineering is.[^3] Infertile or immortal rules can still be interesting, but in narrower
-ways: Life without Death computes with ladders, and Fredkin's B1357/S1357 is nothing but
+ways: [[life-without-death](pages/life-without-death.md)] computes with ladders, and Fredkin's B1357/S1357 is nothing but
 replicators.[^4] The chapter closes by extending both notions to rules whose background is
 not empty but periodic, such as the strobing B0 rules.[^5]
 

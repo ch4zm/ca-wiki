@@ -5,7 +5,7 @@ summary: David Eppstein's paper on gfind, a spaceship search program for Life an
 tags: [source, paper, eppstein, gfind, spaceship, search, de-bruijn, state-space-search, life-like]
 sources: [eppstein-2002-searching-for-spaceships]
 created: 2026-09-25
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Eppstein (2002), Searching for Spaceships
@@ -35,7 +35,7 @@ that cannot be continued, and each state's successors are read off as paths in a
 16-vertex-per-column graph using 64-bit edge masks and a bit-parallel reachability
 pass.[^5]
 
-Results include the 2c/7 weekender and Paul Tooke's c/6 dragon in Life, a c/7 Diamoeba
+Results include the 2c/7 weekender and Paul Tooke's c/6 dragon in Life, a c/7 [[diamoeba](pages/diamoeba.md)]
 spaceship whose back-to-back pairs fill space (answering a Hickerson prize problem), and
 new ships in HighLife, Day & Night and thousands of unnamed rules.[^6] The paper closes
 with open questions, including whether it is even decidable if a given rule has a

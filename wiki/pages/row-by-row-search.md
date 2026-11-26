@@ -5,7 +5,7 @@ summary: Finding spaceships by program - brute force over small patterns, depth-
 tags: [concept, method, search, spaceship, gfind, lifesrc, de-bruijn, state-space-search]
 sources: [eppstein-2002-searching-for-spaceships]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Row-by-row spaceship search
@@ -59,7 +59,7 @@ works).[^3] The graph's size is only a rough guide, since most of it is unreacha
 
 **What it finds, and what it cannot.** Row-by-row search suits ships that are long but
 narrow with low period: the 2c/7 weekender in Life, a c/2 ship 42 cells wide in B27/S0,
-and a c/7 ship in Diamoeba (B35678/S5678) whose back-to-back pairs fill space.[^5]
+and a c/7 ship in [[diamoeba](pages/diamoeba.md)] (B35678/S5678) whose back-to-back pairs fill space.[^5]
 Engineered ships built from [[puffer](pages/puffer.md)]s, such as the
 [[cordership](pages/cordership.md)], are designed by hand. Large, high-period ships with
 no internal structure should exist, but no known method finds them.[^6]

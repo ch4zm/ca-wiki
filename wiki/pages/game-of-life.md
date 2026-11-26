@@ -3,9 +3,9 @@ title: Conway's Game of Life
 category: Rules
 summary: Conway's B3/S23 rule on the eight-cell neighbourhood - survival on two or three live neighbours, birth on exactly three; the most-studied Life-like rule, home of still lifes, oscillators, spaceships, guns, puffers and methuselahs, and computationally universal via glider-stream circuits, with undecidable death of finite patterns
 tags: [rule, life, conway, two-dimensional, totalistic, universality]
-sources: [universality-and-complexity-in-cellular-automata, eppstein-2010-growth-and-decay-in-life-like-ca, cgol-ch9-universal-computation, cgol-ch12-0e0p-metacell, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, statistical-mechanics-of-cellular-automata, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey]
+sources: [universality-and-complexity-in-cellular-automata, eppstein-2010-growth-and-decay-in-life-like-ca, cgol-ch9-universal-computation, cgol-ch12-0e0p-metacell, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, statistical-mechanics-of-cellular-automata, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, gravner-griffeath-1998-cellular-automaton-growth-on-z2]
 created: 2026-09-24
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Conway's Game of Life
@@ -111,6 +111,15 @@ one-dimensional class 4 rule code 20 behaves in a way "strongly reminiscent" of 
 He also notes that Bak had suggested Life is a self-organized critical system (cited via
 Langton, not read).[^25]
 
+**Near critical.** Gravner and Griffeath weigh whether Life is subcritical. Most small
+seeds die or stop within a few thousand generations, no persistent chaotic growth is
+known, and Life started at random on a large torus relaxes to a periodic state, all of
+which suggests it is. Studies of how perturbations spread disagree: Bak, Chen and Creutz
+reported a power-law tail and self-organized criticality, while Bennett and
+Bourzutschky's larger simulations found effects dying off exponentially, at a small rate
+(both cited via Gravner and Griffeath, not read). Their verdict is that Life is
+"remarkably close to critical, by any reasonable definition".[^30]
+
 **Fertile and mortal.** In Eppstein's rule-space terms Life is both *fertile* (the
 glider escapes every bounding box) and *mortal* (some patterns die out), the combination
 he finds shared by the rules with the richest engineering. He also stresses that Life's
@@ -140,6 +149,7 @@ far more easily in two dimensions.[^29]
 - [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] - §2.6: formal definitions of still lifes, oscillators, gliders and guns; Theorem 1 (universality, undecidable death)
 - [[statistical-mechanics-of-cellular-automata](pages/statistical-mechanics-of-cellular-automata.md)] - Sec. V: the rule, standard structures, statistics from random starts, Garden-of-Eden size, universality via glider streams
 - [[computation-at-the-edge-of-chaos](pages/computation-at-the-edge-of-chaos.md)] - λ = 0.273, gliders and blinkers as signals and storage
+- [[gravner-griffeath-1998-cellular-automaton-growth-on-z2](pages/gravner-griffeath-1998-cellular-automaton-growth-on-z2.md)] - near-criticality; the speed bound from threshold growth
 
 ## Related Concepts
 
@@ -193,3 +203,4 @@ far more easily in two dimensions.[^29]
 [^27]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] pp.10-11 [synthesis] - Game of Life by Conway; still life, oscillator, glider, glider gun defined via finite configurations; Fig. 5: still life, period two oscillator, period four glider, period 30 glider gun; objects emerge from random configurations and interact through collisions, "leading to extraordinary complexity"
 [^28]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.11 [synthesis] - "for any given Turing machine M one can effectively construct a finite GOL configuration that dies if and only if machine M halts on the blank tape"; Theorem 1 (Berlekamp et al. [6])
 [^29]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.11 [synthesis] - "gliders in GOL are analogous to the complicated localized structures, or signals, that emerge in class 4 elementary CA"; "in two dimensions it is much easier to make signals cross each other"
+[^30]: [[gravner-griffeath-1998-cellular-automaton-growth-on-z2](pages/gravner-griffeath-1998-cellular-automaton-growth-on-z2.md)] p.46 [synthesis] - "it is natural to surmise that Life should be subcritical"; [BCC] power law tail and self-organized criticality; [BB] "effects die off exponentially quickly, albeit with a small exponential rate"; "the Game of Life is remarkably close to critical, by any reasonable definition"
