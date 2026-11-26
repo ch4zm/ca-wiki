@@ -3,9 +3,9 @@ title: Higher-range outer-totalistic rule
 category: Rules
 summary: HROT - rules where a cell's fate depends on its own state and the count of live cells in a neighbourhood of any range, with arbitrary lists of birth and survival counts; generalizes both Life-like rules and Larger than Life, allows Generations-style decay, and is written Rr,Cc,Slist,Blist,Nn over sixteen neighbourhood shapes in Golly
 tags: [rule-family, hrot, higher-range, outer-totalistic, rulestring, golly, neighbourhood]
-sources: [lifewiki-higher-range-outer-totalistic-rule, lifewiki-higher-range-isotropic-non-totalistic-rule, lifewiki-larger-than-life, lifewiki-apgsearch, lifewiki-catagolue, lifewiki-hexagonal-neighbourhood]
+sources: [raw/lifewiki-higher-range-outer-totalistic-rule.md, raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md, raw/lifewiki-larger-than-life.md, raw/lifewiki-apgsearch.md, raw/lifewiki-catagolue.md, raw/lifewiki-hexagonal-neighbourhood.md]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Higher-range outer-totalistic rule
@@ -61,10 +61,10 @@ number of cases to specify explodes, and most such rulespaces have no notation a
 
 ## Appearances in Sources
 
-- [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] - the whole article
-- [[lifewiki-larger-than-life](pages/lifewiki-larger-than-life.md)] - HROT notation and example rules
-- [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)], [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] - soup search up to range 5
-- [[lifewiki-hexagonal-neighbourhood](pages/lifewiki-hexagonal-neighbourhood.md)] - hexagonal HROT support
+- LifeWiki "Higher-range outer-totalistic rule" (raw/lifewiki-higher-range-outer-totalistic-rule.md) - the whole article
+- LifeWiki "Larger than Life" (raw/lifewiki-larger-than-life.md) - HROT notation and example rules
+- LifeWiki "apgsearch" (raw/lifewiki-apgsearch.md), LifeWiki "Catagolue" (raw/lifewiki-catagolue.md) - soup search up to range 5
+- LifeWiki "Hexagonal neighbourhood" (raw/lifewiki-hexagonal-neighbourhood.md) - hexagonal HROT support
 
 ## Related Concepts
 
@@ -74,10 +74,10 @@ number of cases to specify explodes, and most such rulespaces have no notation a
 - [[moore-neighbourhood](pages/moore-neighbourhood.md)], [[von-neumann-neighbourhood](pages/von-neumann-neighbourhood.md)], [[hexagonal-neighbourhood](pages/hexagonal-neighbourhood.md)] - some of the neighbourhood shapes
 - [[rulestring](pages/rulestring.md)] - how HROT rules are written
 
-[^1]: [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] L7-8 [synthesis] - "a natural generalization of Larger than Life (LtL) rules, and separately a generalization of outer-totalistic rules"; "Unlike LtL, HROT rules allow to define any list of birth and survival conditions. The new state of a cell in the next generation is a function of the number of cells in its neighbourhood and the cell's own state"; "It also supports higher range Generations rules"
-[^2]: [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] L12-36 [synthesis] - notation Rr,Cc,Slist,Blist,Nn; "Golly supports r from 1 to 500, except for the Triangular neighbourhood where r is from 1 to 250"; "Golly supports c from 0 to 256"; Nn may be omitted for Moore; the sixteen Golly neighbourhood codes; "LifeViewer also supports: NF for Far Corners/Edges"
-[^3]: [[lifewiki-larger-than-life](pages/lifewiki-larger-than-life.md)] L37 - "Ranges of consecutive numbers can be contracted via dashes; e.g. S6,7,8,13,14,18 can be expressed as S6-8,13-14,18"
-[^4]: [[lifewiki-larger-than-life](pages/lifewiki-larger-than-life.md)] L84-100 [synthesis] - "R2,C2,S4,6-9,B6-8,N@03ddef - Marine a chaotic rule by MathAndCode"; "R3,C2,S2,B3,N+ - Factorio a semistable rule"; "R4,C2,S9,14,16-17,...,NW1000100010000... - Coexistence a chaotic rule"; "R2,C2,S4-6,B5-6,N# - Hash a chaotic rule"
-[^5]: [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] L9 - "HROT rules are supported by Golly 4.0 and onwards and by LifeViewer"; [[lifewiki-hexagonal-neighbourhood](pages/lifewiki-hexagonal-neighbourhood.md)] L74 - "hexagonal Higher-range outer-totalistic (including Larger than Life) rules are supported from v4.0 onwards"
-[^6]: [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] L98 - "Higher-range outer totalistic (HROT) rules. (up to range 5)"; [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L423 - "Arbitrary outer-totalistic rules (range 1 to 5)"
-[^7]: [[lifewiki-higher-range-isotropic-non-totalistic-rule](pages/lifewiki-higher-range-isotropic-non-totalistic-rule.md)] L99 - "The number of unique transitions for higher ranges tends to be extremely large, and the development of notations for such rules is generally infeasible"
+[^1]: raw/lifewiki-higher-range-outer-totalistic-rule.md L7-8 [synthesis] - "a natural generalization of Larger than Life (LtL) rules, and separately a generalization of outer-totalistic rules"; "Unlike LtL, HROT rules allow to define any list of birth and survival conditions. The new state of a cell in the next generation is a function of the number of cells in its neighbourhood and the cell's own state"; "It also supports higher range Generations rules"
+[^2]: raw/lifewiki-higher-range-outer-totalistic-rule.md L12-36 [synthesis] - notation Rr,Cc,Slist,Blist,Nn; "Golly supports r from 1 to 500, except for the Triangular neighbourhood where r is from 1 to 250"; "Golly supports c from 0 to 256"; Nn may be omitted for Moore; the sixteen Golly neighbourhood codes; "LifeViewer also supports: NF for Far Corners/Edges"
+[^3]: raw/lifewiki-larger-than-life.md L37 - "Ranges of consecutive numbers can be contracted via dashes; e.g. S6,7,8,13,14,18 can be expressed as S6-8,13-14,18"
+[^4]: raw/lifewiki-larger-than-life.md L84-100 [synthesis] - "R2,C2,S4,6-9,B6-8,N@03ddef - Marine a chaotic rule by MathAndCode"; "R3,C2,S2,B3,N+ - Factorio a semistable rule"; "R4,C2,S9,14,16-17,...,NW1000100010000... - Coexistence a chaotic rule"; "R2,C2,S4-6,B5-6,N# - Hash a chaotic rule"
+[^5]: raw/lifewiki-higher-range-outer-totalistic-rule.md L9 - "HROT rules are supported by Golly 4.0 and onwards and by LifeViewer"; raw/lifewiki-hexagonal-neighbourhood.md L74 - "hexagonal Higher-range outer-totalistic (including Larger than Life) rules are supported from v4.0 onwards"
+[^6]: raw/lifewiki-apgsearch.md L98 - "Higher-range outer totalistic (HROT) rules. (up to range 5)"; raw/lifewiki-catagolue.md L423 - "Arbitrary outer-totalistic rules (range 1 to 5)"
+[^7]: raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md L99 - "The number of unique transitions for higher ranges tends to be extremely large, and the development of notations for such rules is generally infeasible"

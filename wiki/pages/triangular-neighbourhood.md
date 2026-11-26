@@ -5,7 +5,7 @@ summary: The 12 cells touching a cell on the grid of equilateral triangles (thre
 tags: [concept, neighbourhood, triangular-grid, lattice, gl-rule, glider]
 sources: [bays-1994-cellular-automata-in-the-triangular-tessellation, bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Triangular neighbourhood
@@ -67,7 +67,7 @@ NL).[^9]
 
 - [[bays-1994-cellular-automata-in-the-triangular-tessellation](pages/bays-1994-cellular-automata-in-the-triangular-tessellation.md)] - the whole paper
 - [[bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations](pages/bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations.md)] - five more triangular GL rules
-- [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] - the NL code
+- LifeWiki "Higher-range outer-totalistic rule" (raw/lifewiki-higher-range-outer-totalistic-rule.md) - the NL code
 
 ## Related Concepts
 
@@ -84,4 +84,4 @@ NL).[^9]
 [^6]: [[bays-1994-cellular-automata-in-the-triangular-tessellation](pages/bays-1994-cellular-automata-in-the-triangular-tessellation.md)] pp.130,142 [synthesis] - "experiments under Conway's rule yield much more residue than any of the GL rules. Furthermore, Life 2333 requires more time to settle ... devices such as 'glider guns' ... will be hard to discover"; Figure 15 orders the six by rate of stabilization
 [^7]: [[bays-1994-cellular-automata-in-the-triangular-tessellation](pages/bays-1994-cellular-automata-in-the-triangular-tessellation.md)] pp.144-146 [synthesis] - rule 2333 "appears to have bounded growth and stabilizes even more slowly than Life 2333. So far no glider has been discovered"; "Growth for this rule decays very slowly, going through wild gyrations"; "no period-two oscillators"; "among rules 0133, 1233, 2333, and 3433, rule 2333 is the only rule where growth is bounded"
 [^8]: [[bays-1994-cellular-automata-in-the-triangular-tessellation](pages/bays-1994-cellular-automata-in-the-triangular-tessellation.md)] pp.148-149 [synthesis] - even and odd cells in a two-dimensional array, "We determine whether a cell is even or odd by finding (I + J) mod 2"; the same program explores "the hexagonal tessellation, the Cairo tessellation ... or the square tessellation"; templates for mixed tilings
-[^9]: [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] L13,L32 - "except for the Triangular neighbourhood where r is from 1 to 250"; "NL for Triangular"
+[^9]: raw/lifewiki-higher-range-outer-totalistic-rule.md L13,L32 - "except for the Triangular neighbourhood where r is from 1 to 250"; "NL for Triangular"

@@ -3,9 +3,9 @@ title: WireWorld
 category: Rules
 summary: Brian Silverman's 1987 four-state Moore-neighbourhood rule (empty, electron head, electron tail, conductor) in which all activity runs along fixed wires that can never be built or destroyed; electrons behave like the Generations rule /12/3 on a conductor background, logic gates are tiny, and the Moore-Owen WireWorld computer runs in Golly computing the primes
 tags: [rule, multistate, wireworld, circuitry, electrons, turing-complete, silverman]
-sources: [lifewiki-wireworld]
+sources: [raw/lifewiki-wireworld.md]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # WireWorld
@@ -53,7 +53,7 @@ two).
 
 ## Appearances in Sources
 
-- [[lifewiki-wireworld](pages/lifewiki-wireworld.md)] - rule, history, and the WireWorld computer
+- LifeWiki "OCA:WireWorld" (raw/lifewiki-wireworld.md) - rule, history, and the WireWorld computer
 
 ## Related Concepts
 
@@ -63,8 +63,8 @@ two).
 - [[von-neumann-29-state-ca](pages/von-neumann-29-state-ca.md)] - another rule where signals travel along fixed transmission cells
 - [[primer](pages/primer.md)] - Life's prime-number pattern
 
-[^1]: [[lifewiki-wireworld](pages/lifewiki-wireworld.md)] L9 - "WireWorld is a 4-state cellular automaton operating in a range-1 2-dimensional Moore neighborhood. It was first proposed by Brian Silverman in 1987 and included in his program PHANTOM FISH TANK. It became widely known after A. K. Dewdney publicized WireWorld in his \"Computer Recreations\" column. WireWorld is particularly suited for simulating digital electronic circuits. Given an infinite tiling of properly put \"wires\", WireWorld is Turing-complete."; L31 - Dewdney, January 1990, Scientific American 262 (1)
-[^2]: [[lifewiki-wireworld](pages/lifewiki-wireworld.md)] L12-22 - states 0 empty, 1 electron head, 2 electron tail, 3 conductor; "conductor → electron head if exactly one or two of the neighboring cells are electron heads, otherwise remains conductor. In other words, patterns composed of state 1 and state 2 cells in a pure state 3 background behave like /12/3, an explosive Generations rule."
-[^3]: [[lifewiki-wireworld](pages/lifewiki-wireworld.md)] L10 - "the entire evolution of WireWorld patterns is confined within so-called wires, static structures, which may not be created, modified or destroyed, but may change the state of their cells in a way resembling the behavior of electronic circuits"
-[^4]: [[lifewiki-wireworld](pages/lifewiki-wireworld.md)] L7,L10,L24 - "Two WireWorld diodes"; "Oscillators in WireWorld are wire structures that pass \"electrons\" as signals periodically, while clocks, electron-producing circuits, may be considered an analogue of guns."; "WireWorld rules allow to construct very small and robust logic gates, triggers, memory banks etc., from which complex computational devices could be easily built."
-[^5]: [[lifewiki-wireworld](pages/lifewiki-wireworld.md)] L25 - "In September 2004 David Moore and Mark Owen released a WireWorld computer, in which the results of calculations are shown in seven-segment displays by running \"electrons\". The computer's instruction set is a highly orthogonal RISC architecture. The program, CPU status and data are stored in a bank of 64 16-bit registers. According to the authors, the computer was designed, with the help of many others, between 1990 and 1992. The version of it included in Golly is preprogrammed to compute and display the sequence of prime numbers."
+[^1]: raw/lifewiki-wireworld.md L9 - "WireWorld is a 4-state cellular automaton operating in a range-1 2-dimensional Moore neighborhood. It was first proposed by Brian Silverman in 1987 and included in his program PHANTOM FISH TANK. It became widely known after A. K. Dewdney publicized WireWorld in his \"Computer Recreations\" column. WireWorld is particularly suited for simulating digital electronic circuits. Given an infinite tiling of properly put \"wires\", WireWorld is Turing-complete."; L31 - Dewdney, January 1990, Scientific American 262 (1)
+[^2]: raw/lifewiki-wireworld.md L12-22 - states 0 empty, 1 electron head, 2 electron tail, 3 conductor; "conductor → electron head if exactly one or two of the neighboring cells are electron heads, otherwise remains conductor. In other words, patterns composed of state 1 and state 2 cells in a pure state 3 background behave like /12/3, an explosive Generations rule."
+[^3]: raw/lifewiki-wireworld.md L10 - "the entire evolution of WireWorld patterns is confined within so-called wires, static structures, which may not be created, modified or destroyed, but may change the state of their cells in a way resembling the behavior of electronic circuits"
+[^4]: raw/lifewiki-wireworld.md L7,L10,L24 - "Two WireWorld diodes"; "Oscillators in WireWorld are wire structures that pass \"electrons\" as signals periodically, while clocks, electron-producing circuits, may be considered an analogue of guns."; "WireWorld rules allow to construct very small and robust logic gates, triggers, memory banks etc., from which complex computational devices could be easily built."
+[^5]: raw/lifewiki-wireworld.md L25 - "In September 2004 David Moore and Mark Owen released a WireWorld computer, in which the results of calculations are shown in seven-segment displays by running \"electrons\". The computer's instruction set is a highly orthogonal RISC architecture. The program, CPU status and data are stored in a bank of 64 16-bit registers. According to the authors, the computer was designed, with the help of many others, between 1990 and 1992. The version of it included in Golly is preprogrammed to compute and display the sequence of prime numbers."

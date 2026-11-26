@@ -3,9 +3,9 @@ title: Rule 110
 category: Rules
 summary: Elementary cellular automaton 110 (01101110) - Wolfram class 4, full of colliding localized signals, and proved computationally universal by Cook and Wolfram; whether it is intrinsically universal is open, as is the universality of its class-4 cousin rule 54
 tags: [rule, rule-110, elementary-ca, class-4, universality, cook, wolfram]
-sources: [theory-of-cellular-automata-a-survey, statistical-mechanics-of-cellular-automata, aucm-ch12-linear-cellular-automata-and-decidability, lifewiki-brians-brain, lifewiki-seeds, lifewiki-star-wars]
+sources: [theory-of-cellular-automata-a-survey, statistical-mechanics-of-cellular-automata, aucm-ch12-linear-cellular-automata-and-decidability, raw/lifewiki-brians-brain.md, raw/lifewiki-seeds.md, raw/lifewiki-star-wars.md]
 created: 2026-09-24
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Rule 110
@@ -50,7 +50,7 @@ finite configuration is P-complete
 ([[reachability-in-cellular-automata](pages/reachability-in-cellular-automata.md)]).[^6]
 
 **A yardstick for 2D rules.** Because Rule 110 is universal, building it inside another
-rule proves that rule universal too. A row or tiling of *unit cells* ([[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)]), each emulating one
+rule proves that rule universal too. A row or tiling of *unit cells* ([[metacell](pages/metacell.md)]), each emulating one
 Rule 110 cell, is the standard route.
 - [[seeds-rule](pages/seeds-rule.md)] (B2/S): a Rule 110 "unit stripe" on a periodically
   tiled grid (Peter Naszvadi, 2020).[^7]
@@ -75,7 +75,7 @@ reasoning).
 
 - [[aucm-ch12-linear-cellular-automata-and-decidability](pages/aucm-ch12-linear-cellular-automata-and-decidability.md)] - the periodic backgrounds in Cook's proof; P-completeness; decidable reachability on finite support
 - [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] - §2.5 (rule table, Fig. 3), §2.6 (Theorem 2, Open problem 1), §6 (Open problem 5)
-- [[lifewiki-seeds](pages/lifewiki-seeds.md)], [[lifewiki-brians-brain](pages/lifewiki-brians-brain.md)], [[lifewiki-star-wars](pages/lifewiki-star-wars.md)] - Rule 110 emulated in 2D rules
+- LifeWiki "OCA:Seeds" (raw/lifewiki-seeds.md), LifeWiki "OCA:Brian's Brain" (raw/lifewiki-brians-brain.md), LifeWiki "OCA:Star Wars" (raw/lifewiki-star-wars.md) - Rule 110 emulated in 2D rules
 - [[statistical-mechanics-of-cellular-automata](pages/statistical-mechanics-of-cellular-automata.md)] - the numbering; the judgement that the legal elementary rules are not universal
 
 ## Related Concepts
@@ -96,8 +96,8 @@ reasoning).
 [^4]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.12 - "We leave the exact form of universality of rule 110 undefined here."
 [^5]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.23 - "The universality of GOL and rule 110 is based on performing Turing machine simulations in the CA."
 [^6]: [[aucm-ch12-linear-cellular-automata-and-decidability](pages/aucm-ch12-linear-cellular-automata-and-decidability.md)] p.270 [synthesis] — "Cook's proof of computational universality uses ultimately periodic configurations ... the left block serves to time the computation whereas the right block encodes the cyclic tag-system that is essential for universality. By contrast, Reachability for rule 110 is trivially decidable for configurations of finite support"; Neary and Woods: "it is P-complete to determine the state of a particular cell at time t of the evolution of a finite configuration under rule 110"
-[^7]: [[lifewiki-seeds](pages/lifewiki-seeds.md)] L21 - "On October 30, 2020, Peter Naszvadi proved that Seeds is Turing-complete on an infinite, periodically-tiled grid by constructing a Rule 110 \"unit stripe\"."
-[^8]: [[lifewiki-brians-brain](pages/lifewiki-brians-brain.md)] L18 - "On November 12, 2020, Yoel Matveyev published a Rule 110 unit cell for Brian's Brain, proving the rule Turing-complete. ... does not contain XOR gates. Instead, it uses AND-NOT gates and toggle flip-flops."
-[^9]: [[lifewiki-star-wars](pages/lifewiki-star-wars.md)] L60,L67 [synthesis] - "Further constructions are possible, for instance an adder and a Rule 110 emulator"; reference 4, FWKnightship (November 18, 2020)
+[^7]: raw/lifewiki-seeds.md L21 - "On October 30, 2020, Peter Naszvadi proved that Seeds is Turing-complete on an infinite, periodically-tiled grid by constructing a Rule 110 \"unit stripe\"."
+[^8]: raw/lifewiki-brians-brain.md L18 - "On November 12, 2020, Yoel Matveyev published a Rule 110 unit cell for Brian's Brain, proving the rule Turing-complete. ... does not contain XOR gates. Instead, it uses AND-NOT gates and toggle flip-flops."
+[^9]: raw/lifewiki-star-wars.md L60,L67 [synthesis] - "Further constructions are possible, for instance an adder and a Rule 110 emulator"; reference 4, FWKnightship (November 18, 2020)
 [^10]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] pp.12, 23 [synthesis] - Open problem 1: "Is the elementary CA rule 54 computationally universal?", described as "another elementary CA that is in Wolfram class 4"; Open problem 5: "Is rule 110 intrinsically universal?"
 [^11]: [[statistical-mechanics-of-cellular-automata](pages/statistical-mechanics-of-cellular-automata.md)] p.630 - "the elementary cellular automata considered here and in Secs. II and III are not of sufficient complexity to be capable of universal computation."

@@ -3,9 +3,9 @@ title: Methuselah
 category: Patterns
 summary: A small Life pattern that takes exceptionally long to stabilize for its size; the R-pentomino (1,103 generations) and acorn are classics, the longest-lived known with 5-13 cells run from 1,105 to 29,126 generations, and the notion resists precise definition
 tags: [pattern-class, life, methuselah, lifespan, stabilization]
-sources: [cgol-ch1-early-life, lifewiki-apgsearch, lifewiki-catagolue]
+sources: [cgol-ch1-early-life, raw/lifewiki-apgsearch.md, raw/lifewiki-catagolue.md]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Methuselah
@@ -61,8 +61,8 @@ a glider kills it.[^9]
 ## Appearances in Sources
 
 - [[cgol-ch1-early-life](pages/cgol-ch1-early-life.md)] - §1.6: definition, Table 1.1, problem cases
-- [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] - methuselah detection and the 16 × 16 record
-- [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] - how lifespans are distributed across soups
+- LifeWiki "apgsearch" (raw/lifewiki-apgsearch.md) - methuselah detection and the 16 × 16 record
+- LifeWiki "Catagolue" (raw/lifewiki-catagolue.md) - how lifespans are distributed across soups
 
 ## Related Concepts
 
@@ -78,6 +78,6 @@ a glider kills it.[^9]
 [^5]: [[cgol-ch1-early-life](pages/cgol-ch1-early-life.md)] p.17 [synthesis] - "these patterns are only known to be optimal for n ≤ 9"; n.22: exhaustive searches by Callahan (1997), Rokicki (2005) and Gotts (2019)
 [^6]: [[cgol-ch1-early-life](pages/cgol-ch1-early-life.md)] p.17 [synthesis] - the R-pentomino "takes considerably longer to stabilize than any other pattern that fits with in a 3 × 3 bounding box, and also much longer to stabilize than any other polyomino with 5 or fewer live cells"; Fig. 1.28: 1 103 generations
 [^7]: [[cgol-ch1-early-life](pages/cgol-ch1-early-life.md)] p.17 - "fits within a 16 × 16 bounding box and has a lifespan of 52 514 generations, which is longer than any other known pattern of this size"
-[^8]: [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] L88,L175-176 [synthesis] - "The record-breaking methuselah 52513M was first discovered in January 2021 by Dylan Chen"; v4.54 "Detection of methuselahs lasting longer than 25,000 generations in Conway's Game of Life"; [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L130-157 [synthesis] - B3/S23 C1/G1 counts from "3,604,497 methuselahs lasting between 25,000 and 25,999 generations" down to "1 methuselah lasting between 52,000 and 52,999 generations"
-[^9]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L328-333 [synthesis] - all-symmetry methuselahs lasting 119,000 to 138,999 generations, each "caused by a switch engine pair that gets killed by a glider"
+[^8]: raw/lifewiki-apgsearch.md L88,L175-176 [synthesis] - "The record-breaking methuselah 52513M was first discovered in January 2021 by Dylan Chen"; v4.54 "Detection of methuselahs lasting longer than 25,000 generations in Conway's Game of Life"; raw/lifewiki-catagolue.md L130-157 [synthesis] - B3/S23 C1/G1 counts from "3,604,497 methuselahs lasting between 25,000 and 25,999 generations" down to "1 methuselah lasting between 52,000 and 52,999 generations"
+[^9]: raw/lifewiki-catagolue.md L328-333 [synthesis] - all-symmetry methuselahs lasting 119,000 to 138,999 generations, each "caused by a switch engine pair that gets killed by a glider"
 [^10]: [[cgol-ch1-early-life](pages/cgol-ch1-early-life.md)] pp.17-19 [synthesis] - glider aimed at a far away blinker or block; switch-engine puffers "grow forever, they do so in a regular and predictable way"; the 736 692-generation ark "was 'mostly' stable"; "a phenomenon that we know when we see"; Chapter 9 patterns "whose long-term behavior ... we have absolutely no hope of determining"

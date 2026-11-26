@@ -3,9 +3,9 @@ title: Replicator
 category: Patterns
 summary: A pattern that produces copies of itself - elementary replicators exist in a few dozen Life-like rules (HighLife's 12-cell replicator, the replicator rule B1357/S1357 where every pattern replicates in 8 directions, a single cell filling the plane in B12345678/S012345678); in Life itself replicators exist only as huge constructions, such as meta-fied HighLife replicators
 tags: [pattern-class, replicator, self-reproduction, highlife, life-like, metacell]
-sources: [eppstein-2010-growth-and-decay-in-life-like-ca, cgol-ch12-0e0p-metacell, lifewiki-unit-cell]
+sources: [eppstein-2010-growth-and-decay-in-life-like-ca, cgol-ch12-0e0p-metacell, raw/lifewiki-unit-cell.md]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Replicator
@@ -69,7 +69,7 @@ rule ([[metacell](pages/metacell.md)]).[^12]
 ## Appearances in Sources
 
 - [[cgol-ch12-0e0p-metacell](pages/cgol-ch12-0e0p-metacell.md)] - §12.1.1: replicators in Life-like rules and their import into Life
-- [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] - replicators that emulate 1D rules
+- LifeWiki "Unit cell" (raw/lifewiki-unit-cell.md) - replicators that emulate 1D rules
 - [[eppstein-2010-growth-and-decay-in-life-like-ca](pages/eppstein-2010-growth-and-decay-in-life-like-ca.md)] - replicators in B36/S245, B368/S12578, B25/S4, B0 rules and the parity rule
 
 ## Related Concepts
@@ -92,4 +92,4 @@ rule ([[metacell](pages/metacell.md)]).[^12]
 [^9]: [[eppstein-2010-growth-and-decay-in-life-like-ca](pages/eppstein-2010-growth-and-decay-in-life-like-ca.md)] pp.26-27 [synthesis] - "B017/S1 supports two different replicators, with periods 8 and 14"; B01367/S0124 "the two copies formed from this replicator are turned at right angles"; B02346/S023 "very tiny replicators consisting of two live cells a knight's move apart"
 [^10]: [[eppstein-2010-growth-and-decay-in-life-like-ca](pages/eppstein-2010-growth-and-decay-in-life-like-ca.md)] p.23 - "Cell (x, y) is alive at step i if and only if the number of ways that a chess king could take i steps to walk from an initially-live cell to (x, y) is odd"; "in this rule there is nothing but replicators. If a starting state has all cells set to live or dead uniformly and independently at random, then the same is true at each subsequent step"
 [^11]: [[cgol-ch12-0e0p-metacell](pages/cgol-ch12-0e0p-metacell.md)] pp.385-387 [synthesis] - "a self-reproducing pattern that interacts with nearby copies of itself"; the meta-fied HighLife replicator "is not the first replicator to be constructed in Life (that honor goes to the linear propagator ...)"
-[^12]: [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] L22-24 [synthesis] - "Parity rule replicators can be described as simulating a one-dimensional cellular automaton. For example, the replicator in HighLife can be described as simulating Rule 6 ... If considered as being period 24 rather than period 12, it could be considered as following Rule 90"; "the U-pentomino is a period-8 natural replicator that emulates Rule 110"; the T-tetromino "with period 2"
+[^12]: raw/lifewiki-unit-cell.md L22-24 [synthesis] - "Parity rule replicators can be described as simulating a one-dimensional cellular automaton. For example, the replicator in HighLife can be described as simulating Rule 6 ... If considered as being period 24 rather than period 12, it could be considered as following Rule 90"; "the U-pentomino is a period-8 natural replicator that emulates Rule 110"; the T-tetromino "with period 2"

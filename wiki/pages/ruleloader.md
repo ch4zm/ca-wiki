@@ -3,9 +3,9 @@ title: RuleLoader
 category: Concepts
 summary: Golly's algorithm for rules defined in external .rule files (rule tables and rule trees) - rule "Foo" loads Foo.rule, a text file of @RULE, @TABLE, @TREE, @COLORS and @ICONS sections; the escape hatch for any rule no rulestring or built-in algorithm covers, and the format apgsearch and Catagolue accept for custom rules
 tags: [concept, golly, ruleloader, rule-table, rule-tree, rule-format, software]
-sources: [lifewiki-ruleloader, lifewiki-apgsearch, lifewiki-catagolue, lifewiki-higher-range-isotropic-non-totalistic-rule, lifewiki-hexagonal-neighbourhood]
+sources: [raw/lifewiki-ruleloader.md, raw/lifewiki-apgsearch.md, raw/lifewiki-catagolue.md, raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md, raw/lifewiki-hexagonal-neighbourhood.md]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # RuleLoader
@@ -49,10 +49,10 @@ where empty neighbourhoods give birth).[^8]
 
 ## Appearances in Sources
 
-- [[lifewiki-ruleloader](pages/lifewiki-ruleloader.md)] - the whole article
-- [[lifewiki-higher-range-isotropic-non-totalistic-rule](pages/lifewiki-higher-range-isotropic-non-totalistic-rule.md)] - rulespaces simulated only through ruletables
-- [[lifewiki-hexagonal-neighbourhood](pages/lifewiki-hexagonal-neighbourhood.md)] - isotropic hex rules in Golly
-- [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)], [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] - custom rules in soup search
+- LifeWiki "RuleLoader" (raw/lifewiki-ruleloader.md) - the whole article
+- LifeWiki "Higher-range isotropic non-totalistic rule" (raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md) - rulespaces simulated only through ruletables
+- LifeWiki "Hexagonal neighbourhood" (raw/lifewiki-hexagonal-neighbourhood.md) - isotropic hex rules in Golly
+- LifeWiki "apgsearch" (raw/lifewiki-apgsearch.md), LifeWiki "Catagolue" (raw/lifewiki-catagolue.md) - custom rules in soup search
 
 ## Related Concepts
 
@@ -60,11 +60,11 @@ where empty neighbourhoods give birth).[^8]
 - [[non-isotropic-rule](pages/non-isotropic-rule.md)] - MAP strings, the other route for rules without a notation
 - [[generations-rule](pages/generations-rule.md)], [[larger-than-life](pages/larger-than-life.md)] - families with their own built-in Golly algorithms
 
-[^1]: [[lifewiki-ruleloader](pages/lifewiki-ruleloader.md)] L8 - "RuleLoader is the algorithm that Golly uses to simulate .rule files, also known as rule tables and rule trees"
-[^2]: [[lifewiki-ruleloader](pages/lifewiki-ruleloader.md)] L35 - "Algorithms QuickLife • HashLife • Generations • Larger than Life • LifeSuper • RuleLoader"
-[^3]: [[lifewiki-ruleloader](pages/lifewiki-ruleloader.md)] L10-18 [synthesis] - "Given the rule string 'Foo', RuleLoader will search for a file called Foo.rule"; "A .rule file contains all the information about a rule: its name, documentation, table/tree data ..., and any color/icon information"; sections start "@XXX... where X is an uppercase letter. If there is more than one section with the same name then only the first one is used. Any unrecognized sections are silently ignored"; @RULE (mandatory), @TABLE, @TREE, @COLORS, @ICONS (optional)
-[^4]: [[lifewiki-higher-range-isotropic-non-totalistic-rule](pages/lifewiki-higher-range-isotropic-non-totalistic-rule.md)] L248-257,L288-297,L397 [synthesis] - 3-state INT and 4-state INT rows marked with note 10: "The rulespace can be simulated via ruletables, however no direct support for the notation exists"
-[^5]: [[lifewiki-hexagonal-neighbourhood](pages/lifewiki-hexagonal-neighbourhood.md)] L37 - "Golly does not support isotropic non-totalistic hexagonal rules using this syntax, so they must instead be simulated using either rule tables or MAP strings"
-[^6]: [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] L187 - "Support for custom cellular automata using Golly rule tables and trees"; [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L433 - "Custom Golly ruletables"
-[^7]: [[lifewiki-higher-range-isotropic-non-totalistic-rule](pages/lifewiki-higher-range-isotropic-non-totalistic-rule.md)] L403 - "Range 2 von Neumann isotropic rules can be searched using Adam P. Goucher's apgsearch by means of a ruletable using a custom neighbourhood"
-[^8]: [[lifewiki-ruleloader](pages/lifewiki-ruleloader.md)] L28-29 [synthesis] - "RuleLoader's B0 handling quirks (discussion thread)"; "'Rule Table Repository'. github.com/GollyGang"
+[^1]: raw/lifewiki-ruleloader.md L8 - "RuleLoader is the algorithm that Golly uses to simulate .rule files, also known as rule tables and rule trees"
+[^2]: raw/lifewiki-ruleloader.md L35 - "Algorithms QuickLife • HashLife • Generations • Larger than Life • LifeSuper • RuleLoader"
+[^3]: raw/lifewiki-ruleloader.md L10-18 [synthesis] - "Given the rule string 'Foo', RuleLoader will search for a file called Foo.rule"; "A .rule file contains all the information about a rule: its name, documentation, table/tree data ..., and any color/icon information"; sections start "@XXX... where X is an uppercase letter. If there is more than one section with the same name then only the first one is used. Any unrecognized sections are silently ignored"; @RULE (mandatory), @TABLE, @TREE, @COLORS, @ICONS (optional)
+[^4]: raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md L248-257,L288-297,L397 [synthesis] - 3-state INT and 4-state INT rows marked with note 10: "The rulespace can be simulated via ruletables, however no direct support for the notation exists"
+[^5]: raw/lifewiki-hexagonal-neighbourhood.md L37 - "Golly does not support isotropic non-totalistic hexagonal rules using this syntax, so they must instead be simulated using either rule tables or MAP strings"
+[^6]: raw/lifewiki-apgsearch.md L187 - "Support for custom cellular automata using Golly rule tables and trees"; raw/lifewiki-catagolue.md L433 - "Custom Golly ruletables"
+[^7]: raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md L403 - "Range 2 von Neumann isotropic rules can be searched using Adam P. Goucher's apgsearch by means of a ruletable using a custom neighbourhood"
+[^8]: raw/lifewiki-ruleloader.md L28-29 [synthesis] - "RuleLoader's B0 handling quirks (discussion thread)"; "'Rule Table Repository'. github.com/GollyGang"

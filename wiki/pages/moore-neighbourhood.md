@@ -3,9 +3,9 @@ title: Moore Neighbourhood
 category: Concepts
 summary: The nine-cell neighbourhood (a cell plus its eight orthogonal and diagonal neighbours) that Moore used for tessellation structures; contains the five-cell von Neumann neighbourhood as a special case
 tags: [concept, neighbourhood, moore, lattice]
-sources: [bays-1987-candidates-for-the-game-of-life-in-three-dimensions, lifewiki-von-neumann-neighbourhood, lifewiki-hexagonal-neighbourhood, lifewiki-higher-range-outer-totalistic-rule, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, machine-models-of-self-reproduction, theory-of-cellular-automata-a-survey]
+sources: [bays-1987-candidates-for-the-game-of-life-in-three-dimensions, raw/lifewiki-von-neumann-neighbourhood.md, raw/lifewiki-hexagonal-neighbourhood.md, raw/lifewiki-higher-range-outer-totalistic-rule.md, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, machine-models-of-self-reproduction, theory-of-cellular-automata-a-survey]
 created: 2026-09-24
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Moore Neighbourhood
@@ -64,8 +64,8 @@ this sense at all. It partitions the plane into blocks.[^11]
 
 ## Appearances in Sources
 
-- [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] - the centre cell may or may not count, by context
-- [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] - Moore as one of many HROT neighbourhoods
+- LifeWiki "von Neumann neighbourhood" (raw/lifewiki-von-neumann-neighbourhood.md) - the centre cell may or may not count, by context
+- LifeWiki "Higher-range outer-totalistic rule" (raw/lifewiki-higher-range-outer-totalistic-rule.md) - Moore as one of many HROT neighbourhoods
 - [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] - von Neumann and Moore neighbourhoods in d dimensions; radius r; radius-½ and one-way CA
 - [[machine-models-of-self-reproduction](pages/machine-models-of-self-reproduction.md)] - defines the nine-cell neighbourhood for tessellation structures
 - [[tsra-part2-ch2](pages/tsra-part2-ch2.md)] - von Neumann's choice of four neighbours over eight
@@ -91,8 +91,8 @@ this sense at all. It partitions the plane into blocks.[^11]
 [^2]: [[machine-models-of-self-reproduction](pages/machine-models-of-self-reproduction.md)] p.21 [synthesis] - in the formal quintuple, f maps the states of the 3^N neighbours of a cell at T − 1 to its state at T
 [^3]: [[machine-models-of-self-reproduction](pages/machine-models-of-self-reproduction.md)] p.21 [synthesis] - von Neumann's construction uses the five cells V and X of Fig. 2; his definition is included by making the next state independent of the D cells
 [^4]: [[tsra-part2-ch2](pages/tsra-part2-ch2.md)] pp.132-134 [synthesis] - the four nearest neighbours chosen over eight for simplicity
-[^5]: [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] L7 - "the region of interest itself may or may not be considered part of the von Neumann neighbourhood, depending on context). For example, the von Neumann neighbourhood of a single cell consists of the four cells orthogonally touching it"
-[^6]: [[lifewiki-hexagonal-neighbourhood](pages/lifewiki-hexagonal-neighbourhood.md)] L7 [synthesis] - "the set of all cells that are adjacent to the region of interest ... on the hexagonal tiling"; [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] L17-36 [synthesis] - "Nn specifies the extended neighborhood type and can be omitted for the Moore neighbourhood"; the neighbourhood codes
+[^5]: raw/lifewiki-von-neumann-neighbourhood.md L7 - "the region of interest itself may or may not be considered part of the von Neumann neighbourhood, depending on context). For example, the von Neumann neighbourhood of a single cell consists of the four cells orthogonally touching it"
+[^6]: raw/lifewiki-hexagonal-neighbourhood.md L7 [synthesis] - "the set of all cells that are adjacent to the region of interest ... on the hexagonal tiling"; raw/lifewiki-higher-range-outer-totalistic-rule.md L17-36 [synthesis] - "Nn specifies the extended neighborhood type and can be omitted for the Moore neighbourhood"; the neighbourhood codes
 [^7]: [[bays-1987-candidates-for-the-game-of-life-in-three-dimensions](pages/bays-1987-candidates-for-the-game-of-life-in-three-dimensions.md)] pp.375,393 [synthesis] - "In three dimensions, a cell can have from 0 to 26 living neighbors"; "six 'face' neighbors, twelve 'edge' neighbors and eight 'corner' neighbors"; only 4555 and 5766 satisfy definition 1
 [^8]: [[machine-models-of-self-reproduction](pages/machine-models-of-self-reproduction.md)] pp.23, 29 [synthesis] - each unit of time lets the non-quiescent region grow only one cell in each direction; local action confines information from outside an array to a thin boundary layer
 [^9]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.5 [synthesis] - von Neumann neighbourhood ‖y‖₁ ≤ 1 with 2d + 1 neighbours; Moore neighbourhood ‖y‖∞ ≤ 1 with 3ᵈ neighbours; radius-r CA; "Moore neighborhood is of radius 1"; radius-½ offsets with each yᵢ 0 or 1; "A one-dimensional, radius-½ CA is also called one-way, or OCA for short"; information cannot flow to the positive direction

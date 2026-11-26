@@ -3,9 +3,9 @@ title: Star Trek (B3/S0248)
 category: Rules
 summary: The Life-like rule B3/S0248 - Life's birth-on-three with survival on 0, 2, 4 or 8 neighbours; stable in character, with spaceships at c/2 through c/6 orthogonally and c/3 through c/5 diagonally; its name pairs it with the Generations rule Star Wars, to which it is not mathematically related
 tags: [rule, life-like, star-trek, b3-s0248, stable, spaceships]
-sources: [eppstein-2010-growth-and-decay-in-life-like-ca, lifewiki-star-trek, lifewiki-star-wars]
+sources: [eppstein-2010-growth-and-decay-in-life-like-ca, raw/lifewiki-star-trek.md, raw/lifewiki-star-wars.md]
 created: 2026-09-25
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Star Trek (B3/S0248)
@@ -41,8 +41,8 @@ two space-opera franchises; the mathematics goes separate ways.
 
 ## Appearances in Sources
 
-- [[lifewiki-star-trek](pages/lifewiki-star-trek.md)] - the rule and its spaceships
-- [[lifewiki-star-wars](pages/lifewiki-star-wars.md)] - disambiguation note naming Star Trek
+- LifeWiki "OCA:Star Trek" (raw/lifewiki-star-trek.md) - the rule and its spaceships
+- LifeWiki "OCA:Star Wars" (raw/lifewiki-star-wars.md) - disambiguation note naming Star Trek
 
 ## Related Concepts
 
@@ -52,7 +52,7 @@ two space-opera franchises; the mathematics goes separate ways.
 - [[spaceship](pages/spaceship.md)] - its best-documented objects
 - [[fertile-and-mortal-rules](pages/fertile-and-mortal-rules.md)] - its spaceships make it fertile
 
-[^1]: [[lifewiki-star-trek](pages/lifewiki-star-trek.md)] L8-16,L19 - rulestrings "0248/3", "B3/S0248"; rule integer 141832; character "Stable"; black/white reversal "B12357/S01234678"; "Star Trek is a Life-like cellular automaton with rulestring B3/S0248. Dead cells are born if they have 3 neighbours and alive cells survive if they have no, 2, 4 or 8 neighbours."
-[^2]: [[lifewiki-star-trek](pages/lifewiki-star-trek.md)] L27-53 [synthesis] - spaceship gallery: orthogonal c/2, c/3, c/4, "c/5, found by Rocknlol in 2020", c/6; diagonal "c/3d, found by LaundryPizza03 in 2020", c/4d, "c/5d, found by LaundryPizza03 in 2021"
+[^1]: raw/lifewiki-star-trek.md L8-16,L19 - rulestrings "0248/3", "B3/S0248"; rule integer 141832; character "Stable"; black/white reversal "B12357/S01234678"; "Star Trek is a Life-like cellular automaton with rulestring B3/S0248. Dead cells are born if they have 3 neighbours and alive cells survive if they have no, 2, 4 or 8 neighbours."
+[^2]: raw/lifewiki-star-trek.md L27-53 [synthesis] - spaceship gallery: orthogonal c/2, c/3, c/4, "c/5, found by Rocknlol in 2020", c/6; diagonal "c/3d, found by LaundryPizza03 in 2020", c/4d, "c/5d, found by LaundryPizza03 in 2021"
 [^3]: [[eppstein-2010-growth-and-decay-in-life-like-ca](pages/eppstein-2010-growth-and-decay-in-life-like-ca.md)] p.7 - "We define a cellular automaton rule to be fertile if it has a finite pattern that eventually escapes any of its bounding boxes"
-[^4]: [[lifewiki-star-wars](pages/lifewiki-star-wars.md)] L16 - "This article is about the Generations rule. For the outer-totalistic rule, see OCA:Star Trek."; [[lifewiki-star-trek](pages/lifewiki-star-trek.md)] L17 - "This article is about the outer-totalistic rule. For the Generations rule, see OCA:Star Wars."
+[^4]: raw/lifewiki-star-wars.md L16 - "This article is about the Generations rule. For the outer-totalistic rule, see OCA:Star Trek."; raw/lifewiki-star-trek.md L17 - "This article is about the outer-totalistic rule. For the Generations rule, see OCA:Star Wars."

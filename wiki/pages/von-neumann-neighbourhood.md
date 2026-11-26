@@ -3,9 +3,9 @@ title: von Neumann neighbourhood
 category: Concepts
 summary: The four cells orthogonally adjacent to a cell (Manhattan distance 1), named for von Neumann's 29-state automaton; 2n cells in n dimensions and 2n(n+1) at range n; with two states and no B1 nothing can leave its bounding box, so spaceships need a third state; written with a V suffix (B1/S0V)
 tags: [concept, neighbourhood, von-neumann, manhattan-distance, lattice]
-sources: [bays-1987-candidates-for-the-game-of-life-in-three-dimensions, lifewiki-von-neumann-neighbourhood, lifewiki-rulestring, lifewiki-larger-than-life, lifewiki-higher-range-outer-totalistic-rule, lifewiki-higher-range-isotropic-non-totalistic-rule, lifewiki-apgsearch, lifewiki-unit-cell]
+sources: [bays-1987-candidates-for-the-game-of-life-in-three-dimensions, raw/lifewiki-von-neumann-neighbourhood.md, raw/lifewiki-rulestring.md, raw/lifewiki-larger-than-life.md, raw/lifewiki-higher-range-outer-totalistic-rule.md, raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md, raw/lifewiki-apgsearch.md, raw/lifewiki-unit-cell.md]
 created: 2026-09-25
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # von Neumann neighbourhood
@@ -62,12 +62,12 @@ universal, as shown with a Rule 110 unit cell; Roger Banks's own proofs date to
 
 ## Appearances in Sources
 
-- [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] - the whole article
-- [[lifewiki-rulestring](pages/lifewiki-rulestring.md)] - the V suffix
-- [[lifewiki-larger-than-life](pages/lifewiki-larger-than-life.md)] - Gnarl, B1/S0V
-- [[lifewiki-higher-range-isotropic-non-totalistic-rule](pages/lifewiki-higher-range-isotropic-non-totalistic-rule.md)] - transition counts at ranges 1 and 2
-- [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] - searching von Neumann rules as isotropic Moore rules
-- [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] - Banks-I
+- LifeWiki "von Neumann neighbourhood" (raw/lifewiki-von-neumann-neighbourhood.md) - the whole article
+- LifeWiki "Rulestring" (raw/lifewiki-rulestring.md) - the V suffix
+- LifeWiki "Larger than Life" (raw/lifewiki-larger-than-life.md) - Gnarl, B1/S0V
+- LifeWiki "Higher-range isotropic non-totalistic rule" (raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md) - transition counts at ranges 1 and 2
+- LifeWiki "apgsearch" (raw/lifewiki-apgsearch.md) - searching von Neumann rules as isotropic Moore rules
+- LifeWiki "Unit cell" (raw/lifewiki-unit-cell.md) - Banks-I
 - [[bays-1987-candidates-for-the-game-of-life-in-three-dimensions](pages/bays-1987-candidates-for-the-game-of-life-in-three-dimensions.md)] - the face-only neighbourhood in 3D
 - [[tsra-part2-ch2](pages/tsra-part2-ch2.md)] - the five-cell neighbourhood of von Neumann's 29-state rule
 
@@ -80,12 +80,12 @@ universal, as shown with a Rule 110 unit cell; Roger Banks's own proofs date to
 - [[metacell](pages/metacell.md)] - the 0E0P metacell works by emulating an 8-state von Neumann rule
 - [[universal-turing-machine](pages/universal-turing-machine.md)] - Banks's universal rules use this neighbourhood
 
-[^1]: [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] L7 - "the set of all cells that are orthogonally adjacent to the region of interest (the region of interest itself may or may not be considered part of the von Neumann neighbourhood, depending on context) ... named after John von Neumann, the creator of the first self-replicating cellular automaton"; L9 "the points at a Manhattan distance of 1 from that cell"
-[^2]: [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] L8,L13 [synthesis] - "a 6-cell octahedral neighborhood for a cellular automaton in three dimensions"; 2n cells in n dimensions; range n defined recursively; "The number of cells in the von Neumann neighbourhood of range n of a single cell is given by 2 n (n + 1)"
-[^3]: [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] L11 - "With two states, patterns cannot escape their bounding box without B1, which causes patterns to grow at the speed of light, so spaceships are impossible. However, a three-state rule has been found in which many spaceships (and rakes and breeders) exist"
-[^4]: [[lifewiki-larger-than-life](pages/lifewiki-larger-than-life.md)] L52-55 - "R1,C2,S0,B1,NN B1/S0V Gnarl an exploding rule by Kellie Evans"
+[^1]: raw/lifewiki-von-neumann-neighbourhood.md L7 - "the set of all cells that are orthogonally adjacent to the region of interest (the region of interest itself may or may not be considered part of the von Neumann neighbourhood, depending on context) ... named after John von Neumann, the creator of the first self-replicating cellular automaton"; L9 "the points at a Manhattan distance of 1 from that cell"
+[^2]: raw/lifewiki-von-neumann-neighbourhood.md L8,L13 [synthesis] - "a 6-cell octahedral neighborhood for a cellular automaton in three dimensions"; 2n cells in n dimensions; range n defined recursively; "The number of cells in the von Neumann neighbourhood of range n of a single cell is given by 2 n (n + 1)"
+[^3]: raw/lifewiki-von-neumann-neighbourhood.md L11 - "With two states, patterns cannot escape their bounding box without B1, which causes patterns to grow at the speed of light, so spaceships are impossible. However, a three-state rule has been found in which many spaceships (and rakes and breeders) exist"
+[^4]: raw/lifewiki-larger-than-life.md L52-55 - "R1,C2,S0,B1,NN B1/S0V Gnarl an exploding rule by Kellie Evans"
 [^5]: [[bays-1987-candidates-for-the-game-of-life-in-three-dimensions](pages/bays-1987-candidates-for-the-game-of-life-in-three-dimensions.md)] p.393 [synthesis] - "Life.001 R similarly deals only with the six face neighbors"; "Two additional gliders have been found - one in Life.011 4544 and another in Life.110 4544. These are the only rules that seem to support gliders ... primordial soup experiments with Life.110 4544 and Life.011 4544 usually lead to unbounded growth"
-[^6]: [[lifewiki-higher-range-isotropic-non-totalistic-rule](pages/lifewiki-higher-range-isotropic-non-totalistic-rule.md)] L120-127,L208-217 [synthesis] - range-1 von Neumann, 2 states: 6 transitions; R2 von Neumann INT: 618 transitions
-[^7]: [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] L97,L107 [synthesis] - "Isotropic von Neumann neighbourhood rules. (implicitly by isotropic non-totalistic Moore neighbourhood rules)"; "the von Neumann neighbourhood can be indirectly simulated by isotropic Moore rules"
-[^8]: [[lifewiki-rulestring](pages/lifewiki-rulestring.md)] L13 - "a suffixed V indicates that the CA in question uses the von Neumann neighbourhood"; [[lifewiki-higher-range-outer-totalistic-rule](pages/lifewiki-higher-range-outer-totalistic-rule.md)] L20 - "NN for von Neumann neighbourhood"
-[^9]: [[lifewiki-von-neumann-neighbourhood](pages/lifewiki-von-neumann-neighbourhood.md)] L19 - "Banks-I, an early two-state Von Neumann rule"; [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] L44 - "Banks-I: proves logic universality using Matthew Cook's results, simplifying Roger Banks' proofs from 1971"
+[^6]: raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md L120-127,L208-217 [synthesis] - range-1 von Neumann, 2 states: 6 transitions; R2 von Neumann INT: 618 transitions
+[^7]: raw/lifewiki-apgsearch.md L97,L107 [synthesis] - "Isotropic von Neumann neighbourhood rules. (implicitly by isotropic non-totalistic Moore neighbourhood rules)"; "the von Neumann neighbourhood can be indirectly simulated by isotropic Moore rules"
+[^8]: raw/lifewiki-rulestring.md L13 - "a suffixed V indicates that the CA in question uses the von Neumann neighbourhood"; raw/lifewiki-higher-range-outer-totalistic-rule.md L20 - "NN for von Neumann neighbourhood"
+[^9]: raw/lifewiki-von-neumann-neighbourhood.md L19 - "Banks-I, an early two-state Von Neumann rule"; raw/lifewiki-unit-cell.md L44 - "Banks-I: proves logic universality using Matthew Cook's results, simplifying Roger Banks' proofs from 1971"

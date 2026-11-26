@@ -5,7 +5,7 @@ summary: An eight-cell unstable Life object that travels diagonally, reflecting 
 tags: [pattern, life, switch-engine, puffer, ark, infinite-growth, methuselah]
 sources: [cgol-ch5-glider-synthesis, cgol-ch4-spaceships-and-moving-objects, cgol-ch1-early-life]
 created: 2026-09-25
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Switch engine
@@ -71,4 +71,4 @@ from three gliders ([[object-synthesis](pages/object-synthesis.md)]).[^10]
 [^8]: [[cgol-ch1-early-life](pages/cgol-ch1-early-life.md)] pp.18,31 [synthesis] - Fig. 1.30: "A 16-cell pattern that takes a whopping 736 692 generations to stabilize ... this pattern is an ark"; Ex. 1.17: "The 19-cell pattern ... consists of two switch engine predecessors and a blinker, and takes a staggering 6 526 574 generations to stabilize"
 [^9]: [[cgol-ch4-spaceships-and-moving-objects](pages/cgol-ch4-spaceships-and-moving-objects.md)] p.90 - using switch engines "to stabilize each other and erase their debris entirely (thus creating a spaceship) ... Spaceships constructed in this way are called Corderships"
 [^10]: [[cgol-ch5-glider-synthesis](pages/cgol-ch5-glider-synthesis.md)] pp.124-125 [synthesis] - Table 5.2 3-glider syntheses of the switch engine and the glider-producing switch engine; "the only known way of generating infinite growth with just 3 gliders"
-[^6]: [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] L75-76 - "The pufferfish was discovered in the ash of a symmetric soup"; "a p1152 made from two switch engines dubbed the pony express"
+[^6]: raw/lifewiki-apgsearch.md L75-76 - "The pufferfish was discovered in the ash of a symmetric soup"; "a p1152 made from two switch engines dubbed the pony express"

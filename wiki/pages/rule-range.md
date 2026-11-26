@@ -3,9 +3,9 @@ title: Rule range (minimum and maximum rule)
 category: Concepts
 summary: Every pattern consults only some of a rule's birth and survival conditions, so it behaves identically across a whole interval of rules, from a minimum rule (the conditions it uses) to a maximum rule (those plus every condition it never meets); Life's glider works in 256 rules, the Caterpillar in one; the interval lets a single spaceship prove many rules fertile and a single "polyglot" unit cell prove many rules universal
 tags: [concept, rule-space, rule-range, minrule, maxrule, polyglot, life-like, spaceships]
-sources: [eppstein-gliders-in-life-like-cellular-automata, lifewiki-unit-cell, eppstein-2010-growth-and-decay-in-life-like-ca]
+sources: [eppstein-gliders-in-life-like-cellular-automata, raw/lifewiki-unit-cell.md, eppstein-2010-growth-and-decay-in-life-like-ca]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Rule range (minimum and maximum rule)
@@ -70,7 +70,7 @@ its maximum-rule field already carries the second.[^1]
 ## Appearances in Sources
 
 - [[eppstein-gliders-in-life-like-cellular-automata](pages/eppstein-gliders-in-life-like-cellular-automata.md)] - the minrule/maxrule fields of glider.db; the glider and Caterpillar entries; the rule maps
-- [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] - polyglot Rule 110 unit cells; the U-pentomino's isotropic range
+- LifeWiki "Unit cell" (raw/lifewiki-unit-cell.md) - polyglot Rule 110 unit cells; the U-pentomino's isotropic range
 - [[eppstein-2010-growth-and-decay-in-life-like-ca](pages/eppstein-2010-growth-and-decay-in-life-like-ca.md)] - spaceship-based fertility counts
 
 ## Related Concepts
@@ -86,5 +86,5 @@ its maximum-rule field already carries the second.[^1]
 [^3]: https://www.ics.uci.edu/~eppstein/ca/glider.db entry "Caterpillar" - "Caterpillar:Jason Summers, Gabriel Nivasch, and David Bell, 2005:B3/S23:B3/S23:270:0:102"
 [^4]: https://www.ics.uci.edu/~eppstein/ca/glider.db header - "Secondarily, I am also including particularly small gliders, or gliders that work unchanged in many different rules"; [[eppstein-gliders-in-life-like-cellular-automata](pages/eppstein-gliders-in-life-like-cellular-automata.md)] raw/eppstein-ca-map-b3.md L6 - "the number of different velocities listed in my glider database for each rule of the form B3xxxx/Sxxxx"
 [^5]: [[eppstein-2010-growth-and-decay-in-life-like-ca](pages/eppstein-2010-growth-and-decay-in-life-like-ca.md)] p.8 - "We have used our search software, together with searches using small random seeds, to search for spaceships in these B3 rules; so far, we have found that 10736 out of the 16384 possible B3 rules have spaceships and therefore are fertile"
-[^6]: [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] L41,L43,L49 - "One is constructed in CGoL by Jason Summers and later it was trivially shown using Golly that it is a polyglot (works in EightLife, too)"; "B3[8]/S23[8] polyglot: works in Life, EightLife, Pedestrian Life and HoneyLife"; "B36[8]/S236[8] polyglot: HighLife, LowDeath, and others"
-[^7]: [[lifewiki-unit-cell](pages/lifewiki-unit-cell.md)] L24 - "the U-pentomino is a period-8 natural replicator that emulates Rule 110 in rules between B2ei3aci4aei5kqr7e/S01c2-kn3ijry4citwy5aeiq and B2ein3acikq4-jrty5-ceiy6-ck78/S01c2-k3-acen4-a5-jny6-c78"
+[^6]: raw/lifewiki-unit-cell.md L41,L43,L49 - "One is constructed in CGoL by Jason Summers and later it was trivially shown using Golly that it is a polyglot (works in EightLife, too)"; "B3[8]/S23[8] polyglot: works in Life, EightLife, Pedestrian Life and HoneyLife"; "B36[8]/S236[8] polyglot: HighLife, LowDeath, and others"
+[^7]: raw/lifewiki-unit-cell.md L24 - "the U-pentomino is a period-8 natural replicator that emulates Rule 110 in rules between B2ei3aci4aei5kqr7e/S01c2-kn3ijry4citwy5aeiq and B2ein3acikq4-jrty5-ceiy6-ck78/S01c2-k3-acen4-a5-jny6-c78"

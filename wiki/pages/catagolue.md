@@ -3,9 +3,9 @@ title: Catagolue
 category: Concepts
 summary: Adam P. Goucher's ongoing distributed census of the ash of random soups (catagolue.hatsya.com), fed by apgsearch since 2015 - hundreds of trillions of Life soups, thousands of trillions of objects of over half a million kinds, peer-reviewed hauls, 20,000+ other rules, and a general inventory of patterns, glider syntheses and guns
 tags: [concept, census, soup-search, catagolue, apgsearch, natural-history, glider-synthesis]
-sources: [lifewiki-catagolue, lifewiki-apgsearch]
+sources: [raw/lifewiki-catagolue.md, raw/lifewiki-apgsearch.md]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-26
 ---
 
 # Catagolue
@@ -70,8 +70,8 @@ an interesting object, and badges such as "Conchita" for a soup containing a
 
 ## Appearances in Sources
 
-- [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] - the whole article
-- [[lifewiki-apgsearch](pages/lifewiki-apgsearch.md)] - the client that feeds it
+- LifeWiki "Catagolue" (raw/lifewiki-catagolue.md) - the whole article
+- LifeWiki "apgsearch" (raw/lifewiki-apgsearch.md) - the client that feeds it
 
 ## Related Concepts
 
@@ -79,11 +79,11 @@ an interesting object, and badges such as "Conchita" for a soup containing a
 - [[soup-search](pages/soup-search.md)] - the method, and the earlier censuses Catagolue succeeds
 - [[still-life](pages/still-life.md)], [[oscillator](pages/oscillator.md)], [[spaceship](pages/spaceship.md)], [[methuselah](pages/methuselah.md)] - what it counts
 
-[^1]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L31-33,L64,L523 [synthesis] - "an ongoing distributed census of naturally occurring ash objects conducted by Adam P. Goucher, started in late February 2015"; "Catagolue is primarily fed by apgsearch 5.x (apgluxe). Each resulting object is identified by apgsearch by its unique apgcode; the Catagolue website gives overviews over the various classes of objects found, and provides further information as well as sample soups for each object"; n.7 name "an amalgam of "Catalogue" and "GoL""
-[^2]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L31-32,L216 [synthesis] - "Over 100 users have contributed"; soups "of size 16×16 with density 0.5 in an infinite planar universe"; at least 587,443,221,069,880 soups, 7,315,050,809,532,447 objects of 553,848 distinct types; all official symmetries "3,968,879 distinct types"
-[^3]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L73-128,L219-296,L330 [synthesis] - C1 still lifes "All still lifes up to 15 bits" down to "2,570 of the 14,223,867,298 33-bit still lifes"; C1 oscillators dominated by p2 and p3, with tumbler (p14) and Rob's p16; C1 spaceships sidecar, loafer (p7), Schick engine (p12), Coe ship (p16); higher symmetries' oscillators, copperhead and large D8 still lifes; "23 methuselahs lasting between 128,000 and 128,999 generations, caused by a switch engine pair that gets killed by a glider; this is an index fossil"
-[^4]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L421,L434-454 [synthesis] - "only non-exploding rules can reasonably be investigated unless a certain symmetry can be assured to never explode"; "20,644 rules have been investigated"; close Life variants; Day & Night; Bosco's Rule
-[^5]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L32,L457-458 [synthesis] - "Submissions of new results (called hauls) are subjected to both statistical tests and peer-review"; "B3/S2, despite having more than a trillion objects, has verification disabled. This is because there are relatively few but extremely common objects, so the verification system (Parmenides) mistook rare objects and new discoveries as being fake"
-[^6]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L495 - "Although Catagolue verifies that an object in a given rule behaves as specified by its code, the site makes no attempt to reject non-canonical codes"
-[^7]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L387,L460-470 [synthesis] - slow salvo data via "the SS pseudo-symmetry"; "[Catagolue] basically accepts anything that you choose to pass off as a rule name, symmetry type, and apgcode"; zfind example; "Arie Paap found a c/4 diagonal tubstretcher in this manner by piping the output of ikpx into apgsearch ... the tubstretcher could neither be found by ikpx ... nor apgsearch ... in isolation"; database of cheapest known glider syntheses; database of glider guns
-[^8]: [[lifewiki-catagolue](pages/lifewiki-catagolue.md)] L472-475 [synthesis] - user pages; "Users are credited for discoveries if they find one of the first 20 occurrences of an interesting object"; "Conchita: find a soup containing a phoenix"
+[^1]: raw/lifewiki-catagolue.md L31-33,L64,L523 [synthesis] - "an ongoing distributed census of naturally occurring ash objects conducted by Adam P. Goucher, started in late February 2015"; "Catagolue is primarily fed by apgsearch 5.x (apgluxe). Each resulting object is identified by apgsearch by its unique apgcode; the Catagolue website gives overviews over the various classes of objects found, and provides further information as well as sample soups for each object"; n.7 name "an amalgam of "Catalogue" and "GoL""
+[^2]: raw/lifewiki-catagolue.md L31-32,L216 [synthesis] - "Over 100 users have contributed"; soups "of size 16×16 with density 0.5 in an infinite planar universe"; at least 587,443,221,069,880 soups, 7,315,050,809,532,447 objects of 553,848 distinct types; all official symmetries "3,968,879 distinct types"
+[^3]: raw/lifewiki-catagolue.md L73-128,L219-296,L330 [synthesis] - C1 still lifes "All still lifes up to 15 bits" down to "2,570 of the 14,223,867,298 33-bit still lifes"; C1 oscillators dominated by p2 and p3, with tumbler (p14) and Rob's p16; C1 spaceships sidecar, loafer (p7), Schick engine (p12), Coe ship (p16); higher symmetries' oscillators, copperhead and large D8 still lifes; "23 methuselahs lasting between 128,000 and 128,999 generations, caused by a switch engine pair that gets killed by a glider; this is an index fossil"
+[^4]: raw/lifewiki-catagolue.md L421,L434-454 [synthesis] - "only non-exploding rules can reasonably be investigated unless a certain symmetry can be assured to never explode"; "20,644 rules have been investigated"; close Life variants; Day & Night; Bosco's Rule
+[^5]: raw/lifewiki-catagolue.md L32,L457-458 [synthesis] - "Submissions of new results (called hauls) are subjected to both statistical tests and peer-review"; "B3/S2, despite having more than a trillion objects, has verification disabled. This is because there are relatively few but extremely common objects, so the verification system (Parmenides) mistook rare objects and new discoveries as being fake"
+[^6]: raw/lifewiki-catagolue.md L495 - "Although Catagolue verifies that an object in a given rule behaves as specified by its code, the site makes no attempt to reject non-canonical codes"
+[^7]: raw/lifewiki-catagolue.md L387,L460-470 [synthesis] - slow salvo data via "the SS pseudo-symmetry"; "[Catagolue] basically accepts anything that you choose to pass off as a rule name, symmetry type, and apgcode"; zfind example; "Arie Paap found a c/4 diagonal tubstretcher in this manner by piping the output of ikpx into apgsearch ... the tubstretcher could neither be found by ikpx ... nor apgsearch ... in isolation"; database of cheapest known glider syntheses; database of glider guns
+[^8]: raw/lifewiki-catagolue.md L472-475 [synthesis] - user pages; "Users are credited for discoveries if they find one of the first 20 occurrences of an interesting object"; "Conchita: find a soup containing a phoenix"
