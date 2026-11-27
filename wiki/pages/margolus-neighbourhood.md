@@ -52,6 +52,7 @@ d + 1.[^6]
 ## Related Concepts
 
 - [[reversible-cellular-automaton](pages/reversible-cellular-automaton.md)] - what the scheme guarantees, and the representation theorem
+- [[lattice-gas-automaton](pages/lattice-gas-automaton.md)] - the particle automata that GMN-CA are also known as
 - [[conserved-quantity](pages/conserved-quantity.md)] - conservation laws built in by choosing the permutations
 - [[moore-neighbourhood](pages/moore-neighbourhood.md)], [[von-neumann-neighbourhood](pages/von-neumann-neighbourhood.md)], [[hexagonal-neighbourhood](pages/hexagonal-neighbourhood.md)] - the ordinary neighbourhoods it departs from
 - [[universal-turing-machine](pages/universal-turing-machine.md)] - the billiard-ball computer is computationally universal
