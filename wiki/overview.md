@@ -1,7 +1,7 @@
 ---
 title: Overview
 tags: [overview, synthesis]
-sources: [eppstein-2010-growth-and-decay-in-life-like-ca, eppstein-gliders-in-life-like-cellular-automata, eppstein-2002-searching-for-spaceships, bays-1987-candidates-for-the-game-of-life-in-three-dimensions, bays-1994-cellular-automata-in-the-triangular-tessellation, bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations, raw/lifewiki-brians-brain.md, raw/lifewiki-star-trek.md, raw/lifewiki-wireworld.md, raw/lifewiki-seeds.md, raw/lifewiki-rulestring.md, raw/lifewiki-life-like-cellular-automaton.md, raw/lifewiki-von-neumann-neighbourhood.md, raw/lifewiki-hexagonal-neighbourhood.md, raw/lifewiki-larger-than-life.md, raw/lifewiki-higher-range-outer-totalistic-rule.md, raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md, raw/lifewiki-ruleloader.md, raw/lifewiki-unit-cell.md, raw/lifewiki-apgsearch.md, raw/lifewiki-catagolue.md, cgol-ch7-stable-circuitry, cgol-ch8-guns-and-glider-streams, cgol-ch9-universal-computation, cgol-ch10-self-supporting-spaceships, cgol-ch11-universal-construction, raw/lifewiki-generations.md, raw/lifewiki-star-wars.md, raw/lifewiki-list-of-generations-rules.md, golly-help-generations, cgol-ch12-0e0p-metacell, cgol-ch6-periodic-circuitry, cgol-ch5-glider-synthesis, cgol-ch4-spaceships-and-moving-objects, cgol-ch3-oscillators, cgol-ch2-still-lifes, conways-game-of-life-mathematics-and-construction, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, theory-of-self-reproducing-automata, tsra-editors-introduction, tsra-lecture-2, tsra-lecture-3, tsra-lecture-4, tsra-lecture-5, tsra-part2-ch1, tsra-part2-ch2, tsra-part2-ch3, tsra-part2-ch4, tsra-part2-ch5, endomorphisms-and-automorphisms-of-the-shift-dynamical-system, machine-models-of-self-reproduction, converse-of-moores-garden-of-eden-theorem, statistical-mechanics-of-cellular-automata, planetmath-garden-of-eden-theorem, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, automata-universality-computation, aucm-ch12-linear-cellular-automata-and-decidability, gravner-griffeath-1998-cellular-automaton-growth-on-z2]
+sources: [eppstein-2010-growth-and-decay-in-life-like-ca, eppstein-gliders-in-life-like-cellular-automata, eppstein-2002-searching-for-spaceships, bays-1987-candidates-for-the-game-of-life-in-three-dimensions, bays-1994-cellular-automata-in-the-triangular-tessellation, bays-2005-game-of-life-in-hexagonal-and-pentagonal-tessellations, raw/lifewiki-brians-brain.md, raw/lifewiki-star-trek.md, raw/lifewiki-wireworld.md, raw/lifewiki-seeds.md, raw/lifewiki-rulestring.md, raw/lifewiki-life-like-cellular-automaton.md, raw/lifewiki-von-neumann-neighbourhood.md, raw/lifewiki-hexagonal-neighbourhood.md, raw/lifewiki-larger-than-life.md, raw/lifewiki-higher-range-outer-totalistic-rule.md, raw/lifewiki-higher-range-isotropic-non-totalistic-rule.md, raw/lifewiki-ruleloader.md, raw/lifewiki-unit-cell.md, raw/lifewiki-apgsearch.md, raw/lifewiki-catagolue.md, cgol-ch7-stable-circuitry, cgol-ch8-guns-and-glider-streams, cgol-ch9-universal-computation, cgol-ch10-self-supporting-spaceships, cgol-ch11-universal-construction, raw/lifewiki-generations.md, raw/lifewiki-star-wars.md, raw/lifewiki-list-of-generations-rules.md, golly-help-generations, cgol-ch12-0e0p-metacell, cgol-ch6-periodic-circuitry, cgol-ch5-glider-synthesis, cgol-ch4-spaceships-and-moving-objects, cgol-ch3-oscillators, cgol-ch2-still-lifes, conways-game-of-life-mathematics-and-construction, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, theory-of-self-reproducing-automata, tsra-editors-introduction, tsra-lecture-2, tsra-lecture-3, tsra-lecture-4, tsra-lecture-5, tsra-part2-ch1, tsra-part2-ch2, tsra-part2-ch3, tsra-part2-ch4, tsra-part2-ch5, endomorphisms-and-automorphisms-of-the-shift-dynamical-system, machine-models-of-self-reproduction, converse-of-moores-garden-of-eden-theorem, statistical-mechanics-of-cellular-automata, planetmath-garden-of-eden-theorem, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, automata-universality-computation, aucm-ch12-linear-cellular-automata-and-decidability, gravner-griffeath-1998-cellular-automaton-growth-on-z2, gutowitz-victor-1987-local-structure-theory-in-more-than-one-dimension, reia-kinouchi-2014-life-near-critical-metastable-state, fisch-gravner-griffeath-1991-threshold-range-scaling-excitable-ca, joo-lebowitz-2004-pair-approximation-sirs-lattice, boon-dab-kapral-lawniczak-1996-lattice-gas-automata-reactive-systems]
 updated: 2026-11-26
 ---
 
@@ -161,6 +161,20 @@ halting problem and gives von Neumann's [[complexity-threshold](pages/complexity
 an upper bound: too much disorder is as degenerative as too little. Where Wolfram (1983)
 found no phase transition as noise increased, Langton finds one as the rule itself
 changes.
+
+**Mean field and excitable media.** The coarse statistical lens is
+[[local-structure-theory](pages/local-structure-theory.md)]: mean field at the bottom,
+then one-dimensional block theories, then fully two-dimensional blocks. For Life, mean
+field predicts a long-run density of 0.37 against a measured 0.03, and only the
+two-dimensional order closes the gap; Reia and Kinouchi read the gap as vacuum domains
+nucleating and invading the alive phase, with Life just at the threshold.
+[[greenberg-hastings-rule](pages/greenberg-hastings-rule.md)]s take the refractory idea in
+their own direction - a wheel of colors fires color 0 by contact and passes the rest
+through refractory states - and self-organize into spirals whose phase boundaries scale
+with the threshold-range ratio. [[lattice-gas-automaton](pages/lattice-gas-automaton.md)]s
+carry the dispersion-relation method (linearize, Fourier-transform, read growth rates and
+Turing wavelengths), and the [[sirs-model](pages/sirs-model.md)] is the stochastic,
+continuous-time epidemic counterpart of the excitable rules.
 
 **The decidability turn.** Kari (2005) surveys the field as theoretical computer
 science. A rule is a finite triple (S, N, f), and the main question is which properties of
@@ -326,8 +340,12 @@ language recognizers
 - [[generations-rule](pages/generations-rule.md)]
 - [[star-wars-rule](pages/star-wars-rule.md)]
 - [[brians-brain](pages/brians-brain.md)]
+- [[greenberg-hastings-rule](pages/greenberg-hastings-rule.md)]
+- [[sirs-model](pages/sirs-model.md)]
 - [[lambda-parameter](pages/lambda-parameter.md)]
 - [[edge-of-chaos](pages/edge-of-chaos.md)]
+- [[local-structure-theory](pages/local-structure-theory.md)]
+- [[lattice-gas-automaton](pages/lattice-gas-automaton.md)]
 - [[chris-langton](pages/chris-langton.md)]
 - [[jarkko-kari](pages/jarkko-kari.md)]
 - [[reversible-cellular-automaton](pages/reversible-cellular-automaton.md)]
