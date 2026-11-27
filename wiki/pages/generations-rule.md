@@ -89,6 +89,7 @@ explosive rule /12/3, with the tail as the refractory state.[^11]
 ## Related Concepts
 
 - [[life-like-cellular-automaton](pages/life-like-cellular-automaton.md)] - the n = 2 case
+- [[greenberg-hastings-rule](pages/greenberg-hastings-rule.md)] - an excitable-media family whose colors also advance through refractory states
 - [[star-wars-rule](pages/star-wars-rule.md)], [[brians-brain](pages/brians-brain.md)] - the best-known members
 - [[seeds-rule](pages/seeds-rule.md)] - the two-state rule under Brian's Brain
 - [[wireworld](pages/wireworld.md)] - its electrons follow /12/3
