@@ -3,7 +3,7 @@ title: Conway's Game of Life
 category: Rules
 summary: Conway's B3/S23 rule on the eight-cell neighbourhood - survival on two or three live neighbours, birth on exactly three; the most-studied Life-like rule, home of still lifes, oscillators, spaceships, guns, puffers and methuselahs, and computationally universal via glider-stream circuits, with undecidable death of finite patterns
 tags: [rule, life, conway, two-dimensional, totalistic, universality]
-sources: [universality-and-complexity-in-cellular-automata, eppstein-2010-growth-and-decay-in-life-like-ca, cgol-ch9-universal-computation, cgol-ch12-0e0p-metacell, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, statistical-mechanics-of-cellular-automata, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, gravner-griffeath-1998-cellular-automaton-growth-on-z2]
+sources: [universality-and-complexity-in-cellular-automata, eppstein-2010-growth-and-decay-in-life-like-ca, cgol-ch9-universal-computation, cgol-ch12-0e0p-metacell, cgol-ch1-early-life, fantastic-combinations-of-john-conways-life, statistical-mechanics-of-cellular-automata, computation-at-the-edge-of-chaos, theory-of-cellular-automata-a-survey, gravner-griffeath-1998-cellular-automaton-growth-on-z2, gutowitz-victor-1987-local-structure-theory-in-more-than-one-dimension]
 created: 2026-09-24
 updated: 2026-11-26
 ---
@@ -75,7 +75,11 @@ combining known reactions in this way.[^17]
 settles into a steady state within about N² steps, and often ten times sooner. It visits
 very few of its 2^(N²) configurations. Guns almost never arise by chance. Roughly, the density of structures with L live cells falls off like e^(−L₋)/L,
 where L₋ is the size of the smallest configuration that turns into the structure in one
-step.[^18]
+step.[^18] The long-run density of live cells is about 0.03 (Schulman and Seiden measured
+0.029 ± 0.009). The block-probability approximations of
+[[local-structure-theory](pages/local-structure-theory.md)] give 0.37 at mean-field order
+and 0.036 at (2 × 2) order, so only the two-dimensional order lands within error of the
+measurement.[^31]
 
 **Irreversibility.** Like the one-dimensional rules
 ([[irreversibility-and-entropy](pages/irreversibility-and-entropy.md)]), Life is
@@ -204,3 +208,4 @@ far more easily in two dimensions.[^29]
 [^28]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.11 [synthesis] - "for any given Turing machine M one can effectively construct a finite GOL configuration that dies if and only if machine M halts on the blank tape"; Theorem 1 (Berlekamp et al. [6])
 [^29]: [[theory-of-cellular-automata-a-survey](pages/theory-of-cellular-automata-a-survey.md)] p.11 [synthesis] - "gliders in GOL are analogous to the complicated localized structures, or signals, that emerge in class 4 elementary CA"; "in two dimensions it is much easier to make signals cross each other"
 [^30]: [[gravner-griffeath-1998-cellular-automaton-growth-on-z2](pages/gravner-griffeath-1998-cellular-automaton-growth-on-z2.md)] p.46 [synthesis] - "it is natural to surmise that Life should be subcritical"; [BCC] power law tail and self-organized criticality; [BB] "effects die off exponentially quickly, albeit with a small exponential rate"; "the Game of Life is remarkably close to critical, by any reasonable definition"
+[^31]: [[gutowitz-victor-1987-local-structure-theory-in-more-than-one-dimension](pages/gutowitz-victor-1987-local-structure-theory-in-more-than-one-dimension.md)] p.64 [synthesis] - large-time density 0.37 mean field, 0.30 (1 x 2) and (1 x 3), 0.036 (2 x 2); Schulman and Seiden "report the large time density as 0.029 +/- 0.009"; "Its predicted limit density is within experimental error of Schulman and Seiden's empirical estimate"

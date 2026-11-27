@@ -52,9 +52,11 @@ transition at different λ values, spread around a mean.[^6] The
 2-state, 9-neighbour rules.[^7]
 
 **Limits.** Langton calls λ "not necessarily the best parameter". Gutowitz's hierarchy of
-parameterizations has λ as its simplest level and mean field theory as the next (cited via
-Langton, not read). λ is still useful for finding a promising region before looking at
-finer detail, because it is one-dimensional.[^8] It separates behaviours well when K and N
+parameterizations has λ as its simplest level and mean field theory as the next; the
+mean-field level and the block theories above it are
+[[local-structure-theory](pages/local-structure-theory.md)] (hierarchy cited via Langton,
+not read). λ is still useful for finding a promising region before looking at finer detail,
+because it is one-dimensional.[^8] It separates behaviours well when K and N
 are large and poorly when they are small. For the 2-state, 3-neighbour
 [[elementary-cellular-automaton](pages/elementary-cellular-automaton.md)] rules it is only
 roughly correlated with behaviour. Langton suggests this is why earlier classification
@@ -73,6 +75,7 @@ one (threshold 0.402).[^10]
 ## Related Concepts
 
 - [[edge-of-chaos](pages/edge-of-chaos.md)] - the phase transition found by sweeping λ
+- [[local-structure-theory](pages/local-structure-theory.md)] - the block-probability levels above λ, starting at mean field
 - [[cellular-automaton](pages/cellular-automaton.md)] - the rule space being ordered
 - [[elementary-cellular-automaton](pages/elementary-cellular-automaton.md)] - a rule space too small for λ to work well
 - [[game-of-life](pages/game-of-life.md)] - a well-known rule with λ in the transition region

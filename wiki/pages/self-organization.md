@@ -42,7 +42,9 @@ self-organization in cellular automata".[^3]
   only the density predicts ½ for rule 90, 1 − 1/√2 ≈ 0.293 for rule 18, and 2/3 for rule
   182, against the exact 0.5, 0.25 and 0.75. In general it lands within 10-20%. The error
   is itself evidence that the evolution builds correlations.[^6] In Wolfram's summary, the
-  Markov approximation fails because of "feedback".[^7]
+  Markov approximation fails because of "feedback".[^7] The two-dimensional version of the
+  same idea, from mean field up through block theories, is
+  [[local-structure-theory](pages/local-structure-theory.md)].
 - **Two-point correlations.** Additive rules build none from random starts. Rule 18 builds
   correlations that decay exponentially with a correlation length of about 2, the paper's
   "first indication of the generation of order".[^8]

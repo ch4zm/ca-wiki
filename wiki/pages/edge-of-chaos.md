@@ -3,9 +3,9 @@ title: Edge of Chaos
 category: Concepts
 summary: Langton's phase transition between ordered and chaotic cellular-automaton dynamics, found by sweeping the λ parameter - critical slowing down, size-sensitive transients, glider-like particles, and peak mutual information cluster there; Wolfram's class IV sits on it, and Langton conjectures it is where computation (and perhaps life) emerges
 tags: [concept, langton, edge-of-chaos, phase-transition, criticality, entropy, mutual-information, emergent-computation, wolfram-classes]
-sources: [computation-at-the-edge-of-chaos]
+sources: [computation-at-the-edge-of-chaos, reia-kinouchi-2014-life-near-critical-metastable-state]
 created: 2026-09-24
-updated: 2026-09-26
+updated: 2026-11-26
 ---
 
 # Edge of Chaos
@@ -53,7 +53,9 @@ Langton reads four things from this.[^4]
 The transition is not always this clean. Different walks through λ cross it at different
 values, and often the dynamics jumps from fairly ordered to fairly disordered, which looks
 like a first-order transition. Langton concludes that first- and second-order transitions
-both occur.[^5]
+both occur.[^5] A later mean-field study of the outer-totalistic rule space reads Life's own
+transition as first-order and absorbing - vacuum domains nucleate and invade the alive
+phase - placing Life at the "border of extinction" rather than the edge of chaos.[^21]
 
 **The 2D measurements** (K = 8, N = 5, 64 × 64 arrays):
 
@@ -171,3 +173,4 @@ data.[^20]
 [^18]: [[computation-at-the-edge-of-chaos](pages/computation-at-the-edge-of-chaos.md)] p.35 [synthesis] - "life had its origin in just these kinds of extended transient dynamics"; precursors of life "had to gain control over their own dynamical state"; "to steer a delicate course between too much order and too much chaos, the Scylla and Charybdis of dynamical systems"
 [^19]: [[computation-at-the-edge-of-chaos](pages/computation-at-the-edge-of-chaos.md)] pp.35-36 [synthesis] - Sec. 9 quotes von Neumann's critical-size passage; "a slightly different sense of 'complexity'"; "above a certain level of 'complexity', the process of synthesis is also degenerative"; upper and lower bounds "fairly close together and are located in the vicinity of a phase transition"; "at a phase transition here at the 'edge of chaos'"
 [^20]: [[computation-at-the-edge-of-chaos](pages/computation-at-the-edge-of-chaos.md)] pp.34-35 [synthesis] - Sec. 8.2: Kauffman's Boolean nets; Vichniac, Tamayo and Hartman's inhomogeneous CA and critical slowing down vs the halting problem; Packard and Li's elementary rule space; Packard's rules drifting toward the transition; Wootters' mean-field reproduction of Fig. 6
+[^21]: [[reia-kinouchi-2014-life-near-critical-metastable-state](pages/reia-kinouchi-2014-life-near-critical-metastable-state.md)] pp.10-11 [synthesis] - "the most relevant phase transition in our CA rule space is a first-order absorbing transition, not a second-order transition"; LIFE "is a fine-tuned quasicritical nucleation process at the border of extinction"
